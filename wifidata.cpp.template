@@ -1,0 +1,7 @@
+//Copy and rename to wifidata.cpp
+#include "wifidata.h"
+
+uint8_t number_of_wifis = 1;
+struct wifi wifi_list[] = {
+  {.ssid = "SSID", .type = NORMAL_WIFI, .password = "PASSW", .custom_ip = false, .ip = "IP Address", .subnet = "255.255.255.0", .gateway = "Router IP Address", .dns1 = "8.8.8.8", .dns2 = "1.1.1.1"}
+};

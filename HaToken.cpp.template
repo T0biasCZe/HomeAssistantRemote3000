@@ -1,0 +1,9 @@
+//RENAME THIS FILE, AND RENAME IT TO HaToken.c
+//THEN FILL IN THE VALUES BELOW
+
+#include <Arduino.h>
+#include <WString.h>
+
+String haToken = "";
+String haIp = "";
+uint16_t haPort = 0;
